@@ -1,6 +1,6 @@
 # Terminal OpenCL Image Processor
 
-## A GPU accelerated image processor straight from the terminal, can invert colors, mirror and apply Sobel effect on any image inside 'assets/' folder
+## A GPU accelerated image processor straight from the terminal, can invert colors, mirror and apply Sobel edge detection on any image inside 'assets/' folder
 
 #### Requirements: CMake, OpenCL SDK, vcpkg
 
